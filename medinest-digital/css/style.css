@@ -166,19 +166,25 @@ html[lang="bn"] .eyebrow { letter-spacing: .02em; font-size: .9rem; }
 .filter:hover { border-color: var(--teal); color: var(--teal); }
 .filter.active { background: var(--navy); color: #fff; border-color: var(--navy); }
 .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.work { position: relative; border-radius: var(--radius); overflow: hidden; background: #fff; box-shadow: var(--shadow); cursor: pointer; aspect-ratio: 4 / 3; animation: pop .45s ease both; }
-.work img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
-.work:hover img { transform: scale(1.07); }
-.work.fit-contain img { object-fit: contain; }
-.work.fit-contain:hover img { transform: scale(1.03); }
-.work-info { position: absolute; inset: auto 0 0 0; padding: 50px 20px 18px; background: linear-gradient(180deg, transparent, rgba(11,30,93,.88)); color: #fff; transform: translateY(30%); opacity: .0; transition: .35s; }
-.work:hover .work-info, .work:focus-visible .work-info { transform: none; opacity: 1; }
-.work-info small { color: #ffc800; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; }
-.work-info h4 { color: #fff; margin: 2px 0 0; font-size: 1.05rem; }
-.work-zoom { position: absolute; top: 14px; right: 14px; width: 38px; height: 38px; border-radius: 50%; background: #fff; display: grid; place-items: center; color: var(--navy); font-size: 1.1rem; opacity: 0; transform: scale(.7); transition: .3s; }
+.work { position: relative; border-radius: var(--radius); overflow: hidden; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); animation: pop .45s ease both; display: flex; flex-direction: column; }
+.work-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
+.work-track { position: absolute; inset: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.work-track::-webkit-scrollbar { display: none; }
+.work-track img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: start; scroll-snap-stop: always; cursor: zoom-in; }
+.work-info { padding: 14px 18px 16px; display: flex; flex-direction: column; gap: 2px; }
+.work-info h4 { color: var(--navy); margin: 0; font-size: 1.05rem; }
+.work-info small { color: var(--muted); font-weight: 600; font-size: .85rem; white-space: nowrap; }
+.work-zoom { position: absolute; top: 14px; right: 14px; width: 38px; height: 38px; border-radius: 50%; background: #fff; display: grid; place-items: center; color: var(--navy); font-size: 1.1rem; opacity: 0; transform: scale(.7); transition: .3s; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,.15); z-index: 2; }
 .work:hover .work-zoom { opacity: 1; transform: none; }
+.cnav { position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(255,255,255,.95); color: var(--navy); font-size: 1.7rem; line-height: 1; display: grid; place-items: center; cursor: pointer; box-shadow: 0 6px 16px rgba(0,0,0,.18); opacity: 0; transition: opacity .25s; z-index: 2; padding-bottom: 3px; }
+.cnav.prev { left: 12px; } .cnav.next { right: 12px; }
+.work:hover .cnav, .work:focus-within .cnav { opacity: 1; }
+.count { position: absolute; top: 14px; left: 14px; background: rgba(10,26,80,.82); color: #fff; font: 700 .78rem/1 "Figtree", sans-serif; padding: 6px 10px; border-radius: 999px; z-index: 2; }
+.dots { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; gap: 6px; z-index: 2; pointer-events: none; }
+.dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,.7); box-shadow: 0 0 0 1px rgba(10,26,80,.35); transition: .25s; }
+.dots i.on { width: 20px; border-radius: 4px; background: var(--accent); }
 @keyframes pop { from { opacity: 0; transform: scale(.95); } to { opacity: 1; transform: none; } }
-@media (hover: none) { .work-info { opacity: 1; transform: none; } }
+@media (hover: none) { .cnav { opacity: .92; width: 36px; height: 36px; } }
 
 /* ---------- Process ---------- */
 .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; counter-reset: s; }
