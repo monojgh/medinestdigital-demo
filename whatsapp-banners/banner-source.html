@@ -1,0 +1,112 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800;900&family=Hind+Siliguri:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1a50;--deep:#04185a;--blue:#092da5;--gold:#ffc800;--red:#e8101a}
+*{box-sizing:border-box;margin:0}
+body{background:#ccc;font-family:"Hind Siliguri","Figtree",sans-serif}
+.art{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 700px at 90% 8%,rgba(61,99,224,.55),transparent 60%),radial-gradient(700px 600px at 0% 100%,rgba(9,45,165,.6),transparent 60%),linear-gradient(160deg,#0b2273 0%,#04185a 55%,#030f3d 100%);margin:20px}
+.art::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.5px,transparent 1.5px);background-size:34px 34px}
+.plus{position:absolute;opacity:.10}
+.plus::before,.plus::after{content:"";position:absolute;background:#fff;border-radius:12px}
+.plus::before{left:35%;top:0;width:30%;height:100%}.plus::after{top:35%;left:0;height:30%;width:100%}
+.in{position:relative;height:100%;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{height:92px}
+.tag{background:rgba(255,200,0,.15);border:2px solid rgba(255,200,0,.6);color:var(--gold);font-weight:700;border-radius:999px;padding:10px 26px;font-size:30px}
+.kicker{color:var(--gold);font-weight:700}
+h1{font-weight:700;line-height:1.18}
+h1 em{font-style:normal;color:var(--gold)}
+.grid{display:grid;grid-template-columns:1fr 1fr}
+.svc{display:flex;align-items:center;gap:22px;background:#fff;color:var(--navy);border-radius:26px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.svc b{display:block;font-weight:700;line-height:1.2}
+.svc small{display:block;color:#565d72;font-weight:500;line-height:1.3}
+.ic{flex:none;display:grid;place-items:center;border-radius:20px;color:#fff}
+.ic svg{fill:#fff}
+.c1{background:linear-gradient(135deg,#092da5,#4a6fe3)}.c2{background:linear-gradient(135deg,#04185a,#3d4f9e)}.c3{background:linear-gradient(135deg,#e11d48,#fb7185)}.c4{background:linear-gradient(135deg,#0284c7,#38bdf8)}.c5{background:linear-gradient(135deg,#059669,#34d399)}.c6{background:linear-gradient(135deg,#4f46e5,#818cf8)}
+.kit{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#ffd633,#ffc800);color:var(--navy);border-radius:30px;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.kit .l b{display:block;font-weight:700;line-height:1.15}
+.kit .l span{display:block;font-weight:600;line-height:1.35;color:#2a2f45}
+.kit .p{text-align:right;flex:none}
+.kit .p s{display:block;font-family:Figtree;font-weight:700;color:#6b5a14}
+.kit .p b{display:block;font-family:Figtree;font-weight:900;line-height:1;color:var(--red)}
+.kit .p small{font-weight:700;display:block}
+.founder{display:flex;align-items:center;gap:28px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.15);border-radius:30px;padding:24px 30px}
+.founder img{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:5px solid var(--gold);background:#fff}
+.founder b{display:block;font-size:40px;font-weight:700}
+.founder span{display:block;font-size:30px;color:#dbe3ff;line-height:1.35}
+.founder em{font-style:normal;color:var(--gold);font-weight:700}
+.cta{display:flex;align-items:center;gap:26px;background:linear-gradient(135deg,#e8101a,#b8000a);border-radius:30px;box-shadow:0 18px 40px rgba(232,16,26,.35)}
+.cta .w{flex:none;display:grid;place-items:center;background:#25d366;border-radius:50%}
+.cta .w svg{fill:#fff}
+.cta small{display:block;font-weight:600;color:#ffe2e2}
+.cta b{display:block;font-family:Figtree;font-weight:900;letter-spacing:.01em;line-height:1.05}
+.foot{display:flex;justify-content:space-between;align-items:center;color:#cdd6ff;font-weight:600}
+.foot b{color:#fff;font-family:Figtree;font-weight:800}
+/* STATUS 1080x1920 */
+#status{width:1080px;height:1920px}
+#status .in{padding:70px 64px 60px;gap:0}
+#status .kicker{font-size:42px;margin-top:56px}
+#status h1{font-size:76px;margin-top:10px}
+#status .grid{gap:22px;margin-top:56px}
+#status .svc{padding:24px 22px;gap:18px}
+#status .svc b{font-size:36px}#status .svc small{font-size:24px;margin-top:4px}
+#status .ic{width:84px;height:84px}#status .ic svg{width:44px;height:44px}
+#status .kit{margin-top:60px;padding:30px 36px}
+#status .kit .l b{font-size:46px}#status .kit .l span{font-size:27px;margin-top:6px;max-width:560px}
+#status .kit .p s{font-size:32px}#status .kit .p b{font-size:92px}#status .kit .p small{font-size:24px}
+#status .founder{margin-top:56px}
+#status .cta{margin-bottom:0}
+#status .cta{margin-top:auto;padding:28px 34px}
+#status .founder{margin-bottom:30px}
+#status .cta .w{width:110px;height:110px}#status .cta .w svg{width:62px;height:62px}
+#status .cta small{font-size:32px}#status .cta b{font-size:78px}
+#status .foot{margin-top:26px;font-size:30px}
+/* SQUARE 1080x1080 */
+#square{width:1080px;height:1080px}
+#square .in{padding:50px 56px 46px}
+#square .logo{height:74px}#square .tag{font-size:24px;padding:8px 20px}
+#square .kicker{font-size:32px;margin-top:26px}
+#square h1{font-size:62px;margin-top:4px}
+#square .grid{grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:24px}
+#square .svc{padding:16px 16px;gap:14px;border-radius:20px}
+#square .svc b{font-size:28px}
+#square .ic{width:60px;height:60px;border-radius:16px}#square .ic svg{width:32px;height:32px}
+#square .kit{margin-top:22px;padding:22px 30px;border-radius:24px}
+#square .kit .l b{font-size:36px}#square .kit .l span{font-size:22px;margin-top:4px;max-width:600px}
+#square .kit .p s{font-size:24px}#square .kit .p b{font-size:66px}#square .kit .p small{font-size:19px}
+#square .founder{margin-top:20px;margin-bottom:20px;padding:16px 24px;gap:22px;border-radius:24px}
+#square .founder img{width:96px;height:96px;border-width:4px}
+#square .founder b{font-size:30px}
+#square .founder span{font-size:22px}
+#square .cta{margin-top:auto;padding:20px 28px;border-radius:24px}
+#square .cta .w{width:84px;height:84px}#square .cta .w svg{width:46px;height:46px}
+#square .cta small{font-size:24px}#square .cta b{font-size:58px}
+#square .foot{margin-top:18px;font-size:23px}
+</style></head><body>
+
+<div class="art" id="status"><div class="plus" style="width:300px;height:300px;right:-70px;top:430px"></div><div class="plus" style="width:160px;height:160px;left:-40px;top:1120px"></div>
+<div class="in">
+  <div class="top"><img class="logo" src="../medinest-digital/images/logo-white-blue.webp" alt=""><span class="tag">কোলাঘাট</span></div>
+  <p class="kicker">ডাক্তার, ক্লিনিক ও হাসপাতালের জন্য</p>
+  <h1>সব রকম <em>প্রিন্টিং</em> ও<br>ডিজিটাল কাজ এক জায়গায়</h1>
+  <div class="grid"><div class="svc"><span class="ic c6"><svg viewBox="0 0 24 24"><path d="M6 2h12v5h1a3 3 0 0 1 3 3v7h-4v5H6v-5H2v-7a3 3 0 0 1 3-3h1V2zm2 2v3h8V4H8zm0 11v5h8v-5H8zm-3-6a1 1 0 0 0-1 1v5h2v-2h12v2h2v-5a1 1 0 0 0-1-1H5zm12 1h2v2h-2v-2z"/></svg></span><div><b>প্রিন্টিং</b><small>প্রেসক্রিপশন প্যাড, OPD ফাইল, সাইনবোর্ড</small></div></div><div class="svc"><span class="ic c4"><svg viewBox="0 0 24 24"><path d="M18 2a3 3 0 1 1-2.83 4l-6.3 3.15a3 3 0 0 1 0 1.7l6.3 3.15A3 3 0 1 1 15 15.8l-6.3-3.15a3 3 0 1 1 0-5.3L15 4.2A3 3 0 0 1 18 2zm0 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM6 9a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm12 7a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg></span><div><b>সোশ্যাল মিডিয়া</b><small>হেলথ টিপস পোস্ট ও রিল</small></div></div><div class="svc"><span class="ic c3"><svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v10.6l4-4 3 3 4-5 3 3.8V5H5zm0 14h14v-1.4l-3.1-3.9-3.9 4.9-3-3L5 18.4V19zM8.5 6.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></span><div><b>পোস্টার ডিজাইন</b><small>হেলথ ক্যাম্প, লোগো, ব্যানার</small></div></div><div class="svc"><span class="ic c1"><svg viewBox="0 0 24 24"><path d="M3 4h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-7v2h3v2H7v-2h3v-2H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm1 2v10h16V6H4zm2 2h7v2H6V8zm0 3h12v1.5H6V11zm0 2.5h9V15H6v-1.5z"/></svg></span><div><b>ওয়েবসাইট</b><small>অনলাইন অ্যাপয়েন্টমেন্ট সহ</small></div></div><div class="svc"><span class="ic c5"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 2a5 5 0 0 1 5 5c0 3.1-3.2 7.6-5 9.9-1.8-2.3-5-6.8-5-9.9a5 5 0 0 1 5-5zm0 1.8.96 1.95 2.15.31-1.55 1.52.36 2.14L12 10.7l-1.92 1.02.36-2.14-1.55-1.52 2.15-.31L12 5.8z"/></svg></span><div><b>গুগল প্রোফাইল</b><small>ঠিকানা, সময় ও ম্যাপ</small></div></div><div class="svc"><span class="ic c2"><svg viewBox="0 0 24 24"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm0 4v14h10V5H7zm4 15v1h2v-1h-2zM9 7h6v2H9V7zm0 3.5h6v2H9v-2zm0 3.5h4v2H9v-2z"/></svg></span><div><b>ক্লিনিক সফটওয়্যার</b><small>OPD, বিলিং ও রিপোর্ট</small></div></div></div>
+  <div class="kit"><div class="l"><b>চেম্বার স্টার্টার কিট</b><span>লোগো + ২০০ ভিজিটিং কার্ড + ১০ প্রেসক্রিপশন প্যাড + ১০০ লেটারহেড + গুগল প্রোফাইল</span></div>
+    <div class="p"><s>₹4,844</s><b>₹3,999</b><small>মাত্র</small></div></div>
+  <div class="founder"><img src="../medinest-digital/images/founder.webp" alt=""><div><b>মনোজ দাস, ফাউন্ডার</b><span><em>৮+ বছর</em> স্বাস্থ্যসেবায় কাজের অভিজ্ঞতা —<br>তাই আপনার কাজের ভাষা আমরা বুঝি</span></div></div>
+  <div class="cta"><span class="w"><svg viewBox="0 0 24 24"><path d="M12 21.8a9.8 9.8 0 0 1-5-1.37l-.36-.22-3.72.98 1-3.63-.24-.37A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.88 17.8L.2 24l6.33-1.66A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4zM17.5 14.4c-.3-.15-1.75-.86-2-.96-.28-.1-.48-.15-.68.15s-.78.96-.95 1.16c-.18.2-.35.22-.65.07a8.2 8.2 0 0 1-4.06-3.55c-.17-.3 0-.46.13-.6l.45-.53c.15-.17.2-.3.3-.5s.05-.37-.03-.52c-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.5h-.57a1.1 1.1 0 0 0-.8.37 3.3 3.3 0 0 0-1.04 2.47 5.8 5.8 0 0 0 1.2 3.07 13.2 13.2 0 0 0 5.07 4.48c1.9.82 2.6.88 3.56.74a3.06 3.06 0 0 0 2-1.42 2.5 2.5 0 0 0 .18-1.42c-.08-.12-.27-.2-.57-.35z"/></svg></span><div><small>ফ্রি পরামর্শ ও কোটেশনের জন্য হোয়াটসঅ্যাপ করুন</small><b>91632 29122</b></div></div>
+  <div class="foot"><b>medinestdigital.com</b><span>বারবরিশা, কোলাঘাট, পূর্ব মেদিনীপুর</span></div>
+</div></div>
+
+<div class="art" id="square"><div class="plus" style="width:240px;height:240px;right:-60px;top:250px"></div>
+<div class="in">
+  <div class="top"><img class="logo" src="../medinest-digital/images/logo-white-blue.webp" alt=""><span class="tag">কোলাঘাট</span></div>
+  <p class="kicker">ডাক্তার, ক্লিনিক ও হাসপাতালের জন্য</p>
+  <h1>সব রকম <em>প্রিন্টিং</em> ও ডিজিটাল কাজ</h1>
+  <div class="grid"><div class="svc"><span class="ic c6"><svg viewBox="0 0 24 24"><path d="M6 2h12v5h1a3 3 0 0 1 3 3v7h-4v5H6v-5H2v-7a3 3 0 0 1 3-3h1V2zm2 2v3h8V4H8zm0 11v5h8v-5H8zm-3-6a1 1 0 0 0-1 1v5h2v-2h12v2h2v-5a1 1 0 0 0-1-1H5zm12 1h2v2h-2v-2z"/></svg></span><div><b>প্রিন্টিং</b></div></div><div class="svc"><span class="ic c4"><svg viewBox="0 0 24 24"><path d="M18 2a3 3 0 1 1-2.83 4l-6.3 3.15a3 3 0 0 1 0 1.7l6.3 3.15A3 3 0 1 1 15 15.8l-6.3-3.15a3 3 0 1 1 0-5.3L15 4.2A3 3 0 0 1 18 2zm0 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM6 9a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm12 7a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg></span><div><b>সোশ্যাল মিডিয়া</b></div></div><div class="svc"><span class="ic c3"><svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v10.6l4-4 3 3 4-5 3 3.8V5H5zm0 14h14v-1.4l-3.1-3.9-3.9 4.9-3-3L5 18.4V19zM8.5 6.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></span><div><b>পোস্টার ডিজাইন</b></div></div><div class="svc"><span class="ic c1"><svg viewBox="0 0 24 24"><path d="M3 4h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-7v2h3v2H7v-2h3v-2H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm1 2v10h16V6H4zm2 2h7v2H6V8zm0 3h12v1.5H6V11zm0 2.5h9V15H6v-1.5z"/></svg></span><div><b>ওয়েবসাইট</b></div></div><div class="svc"><span class="ic c5"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 2a5 5 0 0 1 5 5c0 3.1-3.2 7.6-5 9.9-1.8-2.3-5-6.8-5-9.9a5 5 0 0 1 5-5zm0 1.8.96 1.95 2.15.31-1.55 1.52.36 2.14L12 10.7l-1.92 1.02.36-2.14-1.55-1.52 2.15-.31L12 5.8z"/></svg></span><div><b>গুগল প্রোফাইল</b></div></div><div class="svc"><span class="ic c2"><svg viewBox="0 0 24 24"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm0 4v14h10V5H7zm4 15v1h2v-1h-2zM9 7h6v2H9V7zm0 3.5h6v2H9v-2zm0 3.5h4v2H9v-2z"/></svg></span><div><b>ক্লিনিক সফটওয়্যার</b></div></div></div>
+  <div class="kit"><div class="l"><b>চেম্বার স্টার্টার কিট</b><span>লোগো + ২০০ ভিজিটিং কার্ড + ১০ প্রেসক্রিপশন প্যাড + ১০০ লেটারহেড + গুগল প্রোফাইল</span></div>
+    <div class="p"><s>₹4,844</s><b>₹3,999</b></div></div>
+  <div class="founder"><img src="../medinest-digital/images/founder.webp" alt=""><div><b>মনোজ দাস, ফাউন্ডার</b><span><em>৮+ বছর</em> স্বাস্থ্যসেবায় কাজের অভিজ্ঞতা</span></div></div>
+  <div class="cta"><span class="w"><svg viewBox="0 0 24 24"><path d="M12 21.8a9.8 9.8 0 0 1-5-1.37l-.36-.22-3.72.98 1-3.63-.24-.37A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.88 17.8L.2 24l6.33-1.66A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4zM17.5 14.4c-.3-.15-1.75-.86-2-.96-.28-.1-.48-.15-.68.15s-.78.96-.95 1.16c-.18.2-.35.22-.65.07a8.2 8.2 0 0 1-4.06-3.55c-.17-.3 0-.46.13-.6l.45-.53c.15-.17.2-.3.3-.5s.05-.37-.03-.52c-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.5h-.57a1.1 1.1 0 0 0-.8.37 3.3 3.3 0 0 0-1.04 2.47 5.8 5.8 0 0 0 1.2 3.07 13.2 13.2 0 0 0 5.07 4.48c1.9.82 2.6.88 3.56.74a3.06 3.06 0 0 0 2-1.42 2.5 2.5 0 0 0 .18-1.42c-.08-.12-.27-.2-.57-.35z"/></svg></span><div><small>ফ্রি কোটেশনের জন্য হোয়াটসঅ্যাপ করুন</small><b>91632 29122</b></div></div>
+  <div class="foot"><b>medinestdigital.com</b><span>কোলাঘাট, পূর্ব মেদিনীপুর</span></div>
+</div></div>
+</body></html>
