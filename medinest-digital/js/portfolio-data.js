@@ -22,6 +22,21 @@
    ============================================================= */
 window.PORTFOLIO = [
   {
+    cat: "website", en: "Doctor & Clinic Websites", bn: "ডাক্তার ও ক্লিনিকের ওয়েবসাইট", bg: "#022b39",
+    imgs: [
+      "images/portfolio/websites/01-doctor-clinic-websites.webp",
+      "images/portfolio/websites/02-clinic-website.svg",
+      "images/portfolio/websites/03-pharmacy-website.svg"
+    ]
+  },
+  {
+    cat: "app", en: "Clinic Software & Apps", bn: "ক্লিনিক সফটওয়্যার ও অ্যাপ", bg: "#012532",
+    imgs: [
+      "images/portfolio/software/01-clinic-software-apps.webp",
+      "images/portfolio/software/02-opd-software.svg"
+    ]
+  },
+  {
     cat: "print", en: "Medical & Clinic Printing", bn: "মেডিক্যাল ও ক্লিনিক প্রিন্টিং", bg: "#012331",
     imgs: [
       "images/portfolio/printing/01-medical-clinic-printing.webp",
@@ -30,6 +45,13 @@ window.PORTFOLIO = [
       "images/portfolio/printing/04-pharmacy-bag.svg",
       "images/portfolio/printing/05-id-cards.svg",
       "images/portfolio/printing/06-flex-banner.svg"
+    ]
+  },
+  {
+    cat: "google", en: "Google Profile Management", bn: "গুগল প্রোফাইল ম্যানেজমেন্ট", bg: "#f8fdfc",
+    imgs: [
+      "images/portfolio/google-profile/01-google-profile.webp",
+      "images/portfolio/google-profile/02-clinic-profile.svg"
     ]
   },
   {
@@ -44,28 +66,6 @@ window.PORTFOLIO = [
     imgs: [
       "images/portfolio/posters/01-world-health-day.svg",
       "images/portfolio/posters/02-health-camp.svg"
-    ]
-  },
-  {
-    cat: "website", en: "Doctor & Clinic Websites", bn: "ডাক্তার ও ক্লিনিকের ওয়েবসাইট", bg: "#022b39",
-    imgs: [
-      "images/portfolio/websites/01-doctor-clinic-websites.webp",
-      "images/portfolio/websites/02-clinic-website.svg",
-      "images/portfolio/websites/03-pharmacy-website.svg"
-    ]
-  },
-  {
-    cat: "google", en: "Google Profile Management", bn: "গুগল প্রোফাইল ম্যানেজমেন্ট", bg: "#f8fdfc",
-    imgs: [
-      "images/portfolio/google-profile/01-google-profile.webp",
-      "images/portfolio/google-profile/02-clinic-profile.svg"
-    ]
-  },
-  {
-    cat: "app", en: "Clinic Software & Apps", bn: "ক্লিনিক সফটওয়্যার ও অ্যাপ", bg: "#012532",
-    imgs: [
-      "images/portfolio/software/01-clinic-software-apps.webp",
-      "images/portfolio/software/02-opd-software.svg"
     ]
   }
 ];
