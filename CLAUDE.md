@@ -7,3 +7,7 @@
   (Facebook: like/comment/share + পেজটি ফলো করুন; YouTube: like/comment/share + চ্যানেলটি সাবস্ক্রাইব করুন).
   The user will not repeat the CTA lines; they are always included.
 - `index.html` is a single-file demo website for a doctor (Dr. M. Das, Kolkata), English default with a বাংলা toggle.
+- **"মেডিনেস্ট লোগো" / "Medinest logo"** → use the `medinest-logo` skill in `.claude/skills/medinest-logo/`:
+  ready Medinest Digital logo files (blue #092DA5, navy #0A1A50, gold #FFC800) in its `assets/` folder.
+  Use the files as they are; white version on dark backgrounds. The Medinest Bangla channel logo is separate.
+- `medinest-digital/` is the company website (Hostinger upload ZIP: `medinest-digital.zip`).
